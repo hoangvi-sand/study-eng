@@ -1,0 +1,201 @@
+﻿ID,Group,Word,POS,CEFR,IPA,Vietnamese_Reading_Tip,Vietnamese_Meaning,Example_Sentence
+1,Verbs_Core,be (am/is/are),v.,A1,/biː/,bi,"thì, là, ở",I am ready for work.
+2,Verbs_Core,have,v.,A1,/hæv/,hev,có,We have a meeting at 8.
+3,Verbs_Core,do,v.,A1,/duː/,đu,"làm, thực hiện",I do my check every morning.
+4,Verbs_Core,go,v.,A1,/ɡəʊ/,gâu,đi,Let's go to Line 1.
+5,Verbs_Core,come,v.,A1,/kʌm/,căm,"đến, tới",Please come here.
+6,Verbs_Core,make,v.,A1,/meɪk/,mếch,"làm ra, tạo ra",We make electronic boards.
+7,Verbs_Core,take,v.,A1,/teɪk/,tếch,"lấy, cầm, mất (thời gian)",It takes five minutes.
+8,Verbs_Core,get,v.,A1,/ɡet/,ghét,"lấy, nhận, trở nên",Did you get my email?
+9,Verbs_Core,give,v.,A1,/ɡɪv/,ghív,"đưa, cho","Give me the report, please."
+10,Verbs_Core,see,v.,A1,/siː/,xi,"nhìn thấy, hiểu",I see the problem now.
+11,Verbs_Core,know,v.,A1,/nəʊ/,nâu,biết,Do you know his name?
+12,Verbs_Core,think,v.,A1,/θɪŋk/,thinh-k,"nghĩ, cho rằng",I think the sensor is dirty.
+13,Verbs_Core,want,v.,A1,/wɒnt/,quón-t,muốn,I want to learn English.
+14,Verbs_Core,need,v.,A1,/niːd/,nít-đ,cần,We need a new nozzle.
+15,Verbs_Core,use,v.,A1,/juːz/,diu-z,"sử dụng, dùng",How do I use this tool?
+16,Verbs_Core,work,v.,A1,/wɜːk/,quớc-k,"làm việc, chạy (máy)",The machine does not work.
+17,Verbs_Core,check,v.,A1,/tʃek/,chéc-k,kiểm tra,"Check the first board, please."
+18,Verbs_Core,start,v.,A1,/stɑːt/,sờ-tát-t,"bắt đầu, khởi động",Start the line at 7:30.
+19,Verbs_Core,stop,v.,A1,/stɒp/,sờ-tóp-p,dừng lại,Stop the machine right now!
+20,Verbs_Core,wait,v.,A1,/weɪt/,quết-t,"chờ, đợi",Please wait a minute.
+21,Verbs_Action,say,v.,A1,/seɪ/,xây,nói (nội dung gì),What did the manager say?
+22,Verbs_Action,tell,v.,A1,/tel/,teo,"nói với, bảo ai đó",Tell me if you need help.
+23,Verbs_Action,ask,v.,A1,/ɑːsk/,át-s-k,"hỏi, nhờ",Ask the engineer for help.
+24,Verbs_Action,answer,v.,A1,/ˈɑːn.sər/,an-xờ,trả lời,Please answer my question.
+25,Verbs_Action,understand,v.,A1,/ˌʌn.dəˈstænd/,ăn-đơ-sờ-ten-đ,hiểu,"Sorry, I don't understand."
+26,Verbs_Action,explain,v.,A2,/ɪkˈspleɪn/,íc-sờ-pờ-lên,giải thích,Could you explain that again?
+27,Verbs_Action,speak,v.,A1,/spiːk/,sờ-píc-k,nói (ngôn ngữ / tốc độ),Please speak slowly.
+28,Verbs_Action,listen,v.,A1,/ˈlɪs.ən/,lít-xần,lắng nghe,Listen carefully to the alarm.
+29,Verbs_Action,read,v.,A1,/riːd/,rít-đ,đọc,Read the work instruction first.
+30,Verbs_Action,write,v.,A1,/raɪt/,rai-t,"viết, ghi",Write down the error code.
+31,Verbs_Action,send,v.,A1,/send/,xen-đ,gửi,I will send the photo soon.
+32,Verbs_Action,call,v.,A1,/kɔːl/,co-l,"gọi điện, gọi","Call the technician, please."
+33,Verbs_Action,help,v.,A1,/help/,héo-p,giúp đỡ,Can you help me with this?
+34,Verbs_Action,try,v.,A1,/traɪ/,trai,"thử, cố gắng",Let's try again.
+35,Verbs_Action,find,v.,A1,/faɪnd/,phai-n-đ,"tìm, phát hiện",We found the root cause.
+36,Verbs_Action,show,v.,A1,/ʃəʊ/,sâu,"chỉ cho xem, hiển thị","Show me the defect, please."
+37,Verbs_Action,change,v.,A1,/tʃeɪndʒ/,trên-ch,"thay đổi, thay thế",We need to change the feeder.
+38,Verbs_Action,open,v.,A1,/ˈəʊ.pən/,âu-pần,"mở (cửa, nắp, file)",Open the cover slowly.
+39,Verbs_Action,close,v.,A1,/kləʊz/,cờ-lâu-z,đóng lại,Close the door after use.
+40,Verbs_Action,repair,v.,A2,/rɪˈpeər/,ri-pe-ơ,sửa chữa,They are repairing the oven.
+41,Nouns_Core,time,n.,A1,/taɪm/,tham,"thời gian, lần",We don't have much time.
+42,Nouns_Core,day,n.,A1,/deɪ/,đây,ngày,Have a nice day!
+43,Nouns_Core,week,n.,A1,/wiːk/,quíc-k,tuần,See you next week.
+44,Nouns_Core,morning,n.,A1,/ˈmɔː.nɪŋ/,mo-ning,buổi sáng,"Good morning, everyone!"
+45,Nouns_Core,people,n.,A1,/ˈpiː.pəl/,pi-pồ,"mọi người, người",Many people work here.
+46,Nouns_Core,name,n.,A1,/neɪm/,nêm,tên,My name is Nam.
+47,Nouns_Core,home,n.,A1,/həʊm/,hôm,"nhà, về nhà",I go home at 5 PM.
+48,Nouns_Core,food,n.,A1,/fuːd/,phút-đ,"đồ ăn, thức ăn",The food here is good.
+49,Nouns_Core,water,n.,A1,/ˈwɔː.tər/,quo-tờ,nước,Can I have some water?
+50,Nouns_Core,money,n.,A1,/ˈmʌn.i/,măn-ni,tiền,How much money is it?
+51,Nouns_Core,job,n.,A1,/dʒɒb/,gióp-b,"công việc, nghề",I like my new job.
+52,Nouns_Core,company,n.,A1,/ˈkʌm.pə.ni/,căm-pơ-ni,công ty,Our company makes electronics.
+53,Nouns_Core,factory,n.,A2,/ˈfæk.tər.i/,phéc-tơ-ri,"nhà máy, xưởng",I work in an SMT factory.
+54,Nouns_Core,line,n.,A1,/laɪn/,lai-n,"dây chuyền, hàng",Line 2 is running well.
+55,Nouns_Core,machine,n.,A1,/məˈʃiːn/,mơ-sin,máy móc,This machine is very fast.
+56,Nouns_Core,problem,n.,A1,/ˈprɒb.ləm/,pờ-róp-lầm,"vấn đề, sự cố",No problem at all.
+57,Nouns_Core,error,n.,A2,/ˈer.ər/,e-rờ,lỗi (hệ thống/kỹ thuật),There is an error on screen.
+58,Nouns_Core,mistake,n.,A1,/mɪˈsteɪk/,mít-sờ-tếch,lỗi sai (do người),"Sorry, that was my mistake."
+59,Nouns_Core,quality,n.,A2,/ˈkwɒl.ə.ti/,quo-lơ-ti,chất lượng,Quality is our top goal.
+60,Nouns_Core,report,n.,A1,/rɪˈpɔːt/,ri-pót-t,báo cáo,I sent the daily report.
+61,Adjectives_Core,good,adj.,A1,/ɡʊd/,gút-đ,"tốt, ổn",The solder joint looks good.
+62,Adjectives_Core,bad,adj.,A1,/bæd/,bét-đ,"xấu, kém, hỏng",That is a bad component.
+63,Adjectives_Core,big,adj.,A1,/bɪɡ/,bíc-g,"to, lớn",It is a big factory.
+64,Adjectives_Core,small,adj.,A1,/smɔːl/,sờ-mo-l,"nhỏ, bé",This resistor is very small.
+65,Adjectives_Core,new,adj.,A1,/njuː/,niu,mới,We have a new model today.
+66,Adjectives_Core,old,adj.,A1,/əʊld/,âu-đ,"cũ, già",Change the old nozzle.
+67,Adjectives_Core,right,adj.,A1,/raɪt/,rai-t,"đúng, bên phải","Yes, that is right."
+68,Adjectives_Core,wrong,adj.,A1,/rɒŋ/,rong,"sai, nhầm",Something is wrong here.
+69,Adjectives_Core,easy,adj.,A1,/ˈiː.zi/,i-zi,dễ dàng,This step is easy.
+70,Adjectives_Core,hard,adj.,A1,/hɑːd/,hát-đ,"khó, cứng",English is not too hard.
+71,Adjectives_Core,fast,adj.,A1,/fɑːst/,phát-s-t,nhanh,You speak too fast.
+72,Adjectives_Core,slow,adj.,A1,/sləʊ/,sờ-lâu,chậm,The conveyor is too slow.
+73,Adjectives_Core,ready,adj.,A1,/ˈred.i/,ré-đi,sẵn sàng,Line 1 is ready to run.
+74,Adjectives_Core,busy,adj.,A1,/ˈbɪz.i/,bi-zi,bận rộn,I am busy right now.
+75,Adjectives_Core,clean,adj.,A1,/kliːn/,cờ-lin,sạch sẽ,Keep the stencil clean.
+76,Adjectives_Core,dirty,adj.,A1,/ˈdɜː.ti/,đớ-ti,bẩn,The camera lens is dirty.
+77,Adjectives_Core,broken,adj.,A2,/ˈbrəʊ.kən/,bờ-râu-cần,"bị hỏng, gãy, vỡ",The sensor cable is broken.
+78,Adjectives_Core,normal,adj.,A2,/ˈnɔː.məl/,no-mồ,bình thường,Everything is back to normal.
+79,Adjectives_Core,same,adj.,A1,/seɪm/,xêm,giống nhau,It is the same problem.
+80,Adjectives_Core,different,adj.,A1,/ˈdɪf.ər.ənt/,đíp-phơ-rần-t,khác nhau,This part is different.
+81,Function_Time_Place,email,n.,A1,/ˈiː.meɪl/,i-meo,thư điện tử (email),Please check your email.
+82,Function_Time_Place,please,excl.,A1,/pliːz/,pờ-li-z,"làm ơn, vui lòng","Wait here, please."
+83,Function_Time_Place,sorry,adj.,A1,/ˈsɒr.i/,só-ri,xin lỗi,"Sorry, I am late."
+84,Function_Time_Place,thank,v.,A1,/θæŋk/,thanh-k,cảm ơn,Thank you very much!
+85,Function_Time_Place,what,pron.,A1,/wɒt/,quát-t,"cái gì, gì",What is the error?
+86,Function_Time_Place,where,adv.,A1,/weər/,que-ơ,ở đâu,Where is the spare part?
+87,Function_Time_Place,when,adv.,A1,/wen/,quen,khi nào,When do we start?
+88,Function_Time_Place,why,adv.,A1,/waɪ/,quai,tại sao,Why did the line stop?
+89,Function_Time_Place,how,adv.,A1,/haʊ/,hao,"như thế nào, bao nhiêu",How do you fix it?
+90,Function_Time_Place,who,pron.,A1,/huː/,hu,ai,Who is on duty today?
+91,Function_Time_Place,now,adv.,A1,/naʊ/,nao,bây giờ,Check it right now.
+92,Function_Time_Place,today,adv.,A1,/təˈdeɪ/,tơ-đây,hôm nay,Today we run model A.
+93,Function_Time_Place,tomorrow,adv.,A1,/təˈmɒr.əʊ/,tơ-mó-râu,ngày mai,See you tomorrow morning.
+94,Function_Time_Place,yesterday,adv.,A1,/ˈjes.tə.deɪ/,dét-s-tơ-đây,hôm qua,We fixed it yesterday.
+95,Function_Time_Place,here,adv.,A1,/hɪər/,hia,ở đây,Put the board here.
+96,Function_Time_Place,there,adv.,A1,/ðeər/,đe-ơ,"ở kia, ở đó",The tools are over there.
+97,Function_Time_Place,always,adv.,A1,/ˈɔːl.weɪz/,o-quây-z,luôn luôn,Always wear ESD shoes.
+98,Function_Time_Place,never,adv.,A1,/ˈnev.ər/,né-vờ,không bao giờ,Never touch hot parts.
+99,Function_Time_Place,before,prep.,A1,/bɪˈfɔːr/,bi-pho,trước khi,Check FAI before running.
+100,Function_Time_Place,after,prep.,A1,/ˈɑːf.tər/,áp-tờ,sau khi,Clean the desk after work.
+101,SMT_AOI,Production line,n.,SMT/AOI,/prəˈdʌk.ʃən laɪn/,pờ-rơ-đắc-sần lai,Dây chuyền sản xuất,Line 1 is running normally today.
+102,SMT_AOI,SMT Mounter,n.,SMT/AOI,/ˈmaʊn.tər/,mao-tờ,Máy dán linh kiện SMT,The SMT mounter has a feeder error.
+103,SMT_AOI,Reflow oven,n.,SMT/AOI,/ˈriː.fləʊ ˈʌv.ən/,ri-phờ-lâu á-vần,Lò hàn hồi lưu,Check the reflow oven temperature.
+104,SMT_AOI,Solder paste printer (SPI),n.,SMT/AOI,/ˈsɒl.dər peɪst ˈprɪn.tər/,só-đờ pết pờ-rin-tờ,Máy in kem thiếc / SPI,The stencil is blocked.
+105,SMT_AOI,Nozzle,n.,SMT/AOI,/ˈnɒz.əl/,nó-zồ,Đầu hút linh kiện,We need to clean nozzle number 3.
+106,SMT_AOI,Cold solder,n.,SMT/AOI,/kəʊld ˈsɒl.dər/,câu só-đờ,Lỗi hàn ảo / hàn không ngấu,AOI found a cold solder joint on pin 2.
+107,SMT_AOI,Solder bridge,n.,SMT/AOI,/ˈsɒl.dər brɪdʒ/,só-đờ bơ-rít-ch,Lỗi dính thiếc / cầu thiếc,Solder bridging caused a short circuit.
+108,SMT_AOI,Misalignment,n.,SMT/AOI,/ˌmɪs.əˈlaɪn.mənt/,mít-sờ-lai-mần,Lỗi lệch vị trí linh kiện,Resistor R105 has a misalignment issue.
+109,SMT_AOI,Missing component,n.,SMT/AOI,/ˈmɪs.ɪŋ kəmˈpəʊ.nənt/,mít-xing cầm-pâu-nần,Thiếu linh kiện,Missing component at C102. Stop the line.
+110,SMT_AOI,Tombstone,n.,SMT/AOI,/ˈtuːm.stəʊn/,tum-sờ-tôn,Lỗi dựng bia linh kiện,High heat caused a tombstone defect.
+111,SMT_AOI,First Article Inspection (FAI),n.,SMT/AOI,/fɜːst ˈɑː.tɪ.kəl ɪnˈspek.ʃən/,phớt a-ti-cồ in-sờ-péc-sần,Kiểm tra sản phẩm đầu chuyền,We must pass FAI before mass production.
+112,SMT_AOI,Defect analysis,n.,SMT/AOI,/ˈdiː.fekt əˈnæl.ə.sɪs/,đi-phéc ơ-ne-lơ-xít,Phân tích lỗi sản phẩm,The QC engineer is doing defect analysis.
+113,SMT_AOI,Changeover,n.,SMT/AOI,/ˈtʃeɪndʒˌəʊ.vər/,trên-châu-vờ,Chuyển đổi mã hàng (đổi model),Line changeover takes 30 minutes.
+114,SMT_AOI,Downtime,n.,SMT/AOI,/ˈdaʊn.taɪm/,đao-tham,Thời gian dừng máy,We want to reduce machine downtime.
+115,SMT_AOI,Root cause,n.,SMT/AOI,/ruːt kɔːz/,rút co-z,Nguyên nhân gốc rễ,What is the root cause of this alarm?
+116,Oxford_Daily,eat,v.,A1,/iːt/,ít-t,ăn,Where do you eat lunch?
+117,Oxford_Daily,drink,v.,A1,/drɪŋk/,đơ-rinh-k,uống,Drink more water today.
+118,Oxford_Daily,buy,v.,A1,/baɪ/,bai,mua,I want to buy some coffee.
+119,Oxford_Daily,pay,v.,A1,/peɪ/,pây,"trả tiền, thanh toán",Can I pay by card?
+120,Oxford_Daily,live,v.,A1,/lɪv/,líp-v,"sống, sinh sống",I live near the factory.
+121,Oxford_Daily,learn,v.,A1,/lɜːn/,lơn,học,I learn ten words every day.
+122,Oxford_Daily,feel,v.,A1,/fiːl/,phiu,cảm thấy,I feel confident now.
+123,Oxford_Daily,remember,v.,A1,/rɪˈmem.bər/,ri-mém-bờ,nhớ,Remember to wear gloves.
+124,Oxford_Daily,forget,v.,A1,/fəˈɡet/,phơ-ghét-t,quên,Don't forget the safety check.
+125,Oxford_Daily,agree,v.,A2,/əˈɡriː/,ơ-gờ-ri,đồng ý,"Yes, I agree with you."
+126,Oxford_Daily,decide,v.,A2,/dɪˈsaɪd/,đi-xai-đ,quyết định,The leader will decide soon.
+127,Oxford_Daily,finish,v.,A1,/ˈfɪn.ɪʃ/,phí-nít-sh,"hoàn thành, xong",We finished the order on time.
+128,Oxford_Daily,bring,v.,A1,/brɪŋ/,bơ-rinh,"mang theo, đem lại",Bring your ID card tomorrow.
+129,Oxford_Daily,leave,v.,A1,/liːv/,líp-v,"rời đi, để lại",I leave work at 5:30 PM.
+130,Oxford_Daily,arrive,v.,A2,/əˈraɪv/,ơ-rai-v,đến nơi,The engineer arrived early.
+131,Oxford_Daily,family,n.,A1,/ˈfæm.əl.i/,phe-mơ-li,gia đình,My family lives in Hai Phong.
+132,Oxford_Daily,friend,n.,A1,/frend/,phơ-ren-đ,bạn bè,He is my good friend.
+133,Oxford_Daily,manager,n.,A2,/ˈmæn.ɪ.dʒər/,me-ni-giờ,quản lý,Tell the manager about the delay.
+134,Oxford_Daily,engineer,n.,A2,/ˌen.dʒɪˈnɪər/,en-giơ-nia,kỹ sư,Ask the engineer to check it.
+135,Oxford_Daily,meeting,n.,A1,/ˈmiː.tɪŋ/,mít-tinh,cuộc họp,The morning meeting starts at 8.
+136,Oxford_Daily,office,n.,A1,/ˈɒf.ɪs/,óp-phít-s,văn phòng,Please go to the office.
+137,Oxford_Daily,room,n.,A1,/ruːm/,rum,phòng,The meeting room is on floor 2.
+138,Oxford_Daily,door,n.,A1,/dɔːr/,đo,cửa ra vào,Please close the door.
+139,Oxford_Daily,table,n.,A1,/ˈteɪ.bəl/,tây-bồ,"cái bàn, bảng dữ liệu",Put the sample on the table.
+140,Oxford_Daily,phone,n.,A1,/fəʊn/,phôn,điện thoại,Call my phone if needed.
+141,Oxford_Daily,number,n.,A1,/ˈnʌm.bər/,năm-bờ,"con số, số thứ tự",What is the serial number?
+142,Oxford_Daily,price,n.,A1,/praɪs/,pờ-rai-s,giá cả,What is the price of this?
+143,Oxford_Daily,place,n.,A1,/pleɪs/,pờ-lây-s,"nơi chốn, vị trí",Put it in the right place.
+144,Oxford_Daily,way,n.,A1,/weɪ/,quây,"đường đi, cách thức",Is this the right way?
+145,Oxford_Daily,city,n.,A1,/ˈsɪt.i/,xi-ti,thành phố,I work in a big city.
+146,Oxford_Daily,airport,n.,A2,/ˈeə.pɔːt/,e-pót-t,sân bay,How far is the airport?
+147,Oxford_Daily,hotel,n.,A1,/həʊˈtel/,hâu-teo,khách sạn,Our guests stay at that hotel.
+148,Oxford_Daily,bus,n.,A1,/bʌs/,bát-s,xe buýt,I take the company bus.
+149,Oxford_Daily,car,n.,A1,/kɑːr/,ca,xe ô tô,My car is parked outside.
+150,Oxford_Daily,road,n.,A1,/rəʊd/,râu-đ,con đường,Be careful on the road.
+151,Oxford_Daily,early,adj.,A1,/ˈɜː.li/,ơ-li,sớm,I arrived 10 minutes early.
+152,Oxford_Daily,late,adj.,A1,/leɪt/,lết-t,"muộn, trễ","Sorry, I am late today."
+153,Oxford_Daily,important,adj.,A1,/ɪmˈpɔː.tənt/,im-po-tần-t,quan trọng,Safety is very important.
+154,Oxford_Daily,safe,adj.,A2,/seɪf/,xếp-ph,an toàn,Make sure the area is safe.
+155,Oxford_Daily,dangerous,adj.,A2,/ˈdeɪn.dʒər.əs/,đên-giơ-rớt-s,nguy hiểm,High voltage is dangerous.
+156,Oxford_Daily,hot,adj.,A1,/hɒt/,hót-t,nóng,"Careful, the oven is hot!"
+157,Oxford_Daily,cold,adj.,A1,/kəʊld/,câu-đ,lạnh,The weather is cold today.
+158,Oxford_Daily,cheap,adj.,A1,/tʃiːp/,chíp-p,rẻ,This coffee is cheap and good.
+159,Oxford_Daily,expensive,adj.,A1,/ɪkˈspen.sɪv/,íc-sờ-pen-xív,đắt đỏ,This part is very expensive.
+160,Oxford_Daily,careful,adj.,A2,/ˈkeə.fəl/,ke-phồ,cẩn thận,Be careful with small pins.
+161,Oxford_Daily,because,conj.,A1,/bɪˈkɒz/,bi-co-z,bởi vì,Line stopped because of power.
+162,Oxford_Daily,but,conj.,A1,/bʌt/,bắt-t,nhưng,"It is hard, but I can do it."
+163,Oxford_Daily,maybe,adv.,A2,/ˈmeɪ.bi/,mây-bi,"có lẽ, có thể",Maybe the feeder is jammed.
+164,Oxford_Daily,already,adv.,A2,/ɔːlˈred.i/,o-ré-đi,đã rồi,I already sent the email.
+165,Oxford_Daily,together,adv.,A1,/təˈɡeð.ər/,tơ-ghe-đờ,cùng nhau,Let's check it together.
+166,SMT_AOI,Stencil,n.,SMT/AOI,/ˈsten.səl/,sờ-ten-xồ,Lưới thép in kem thiếc,Clean the stencil every hour.
+167,SMT_AOI,Solder paste,n.,SMT/AOI,/ˈsɒl.dər peɪst/,só-đờ pết-s-t,Kem thiếc hàn,Check the solder paste expiration date.
+168,SMT_AOI,Conveyor,n.,SMT/AOI,/kənˈveɪ.ər/,cần-vây-ơ,Băng tải chuyền,Adjust the conveyor width first.
+169,SMT_AOI,Feeder,n.,SMT/AOI,/ˈfiː.dər/,phít-đờ,Bộ cấp linh kiện (Feeder),Feeder slot 12 is jammed.
+170,SMT_AOI,Vacuum,n.,SMT/AOI,/ˈvæk.juːm/,véc-kiu-ầm,Áp suất hút chân không,The vacuum pressure is too low.
+171,SMT_AOI,Calibration,n.,SMT/AOI,/ˌkæl.ɪˈbreɪ.ʃən/,ke-li-bờ-rây-sần,Hiệu chuẩn máy,This machine needs calibration.
+172,SMT_AOI,PCB (Printed Circuit Board),n.,SMT/AOI,/ˌpiː.siːˈbiː/,pi-xi-bi,Bảng mạch in PCB,Place the PCB on the conveyor.
+173,SMT_AOI,Tolerance,n.,SMT/AOI,/ˈtɒl.ər.əns/,to-lơ-rần-s,Dung sai cho phép,The offset is within tolerance.
+174,SMT_AOI,Yield rate,n.,SMT/AOI,/jiːld reɪt/,diu-đ rết-t,Tỷ lệ đạt chất lượng,Our yield rate today is 99.5%.
+175,SMT_AOI,Alarm,n.,SMT/AOI,/əˈlɑːm/,ơ-lam,Cảnh báo lỗi máy,Clear the alarm and restart.
+176,SMT_AOI,Shift,n.,SMT/AOI,/ʃɪft/,síp-t,Ca làm việc (ca ngày/đêm),Night shift starts at 8 PM.
+177,SMT_AOI,Operator,n.,SMT/AOI,/ˈɒp.ər.eɪ.tər/,óp-pơ-rây-tờ,Công nhân vận hành,The operator spotted the defect.
+178,SMT_AOI,Technician,n.,SMT/AOI,/tekˈnɪʃ.ən/,téc-ní-sần,Kỹ thuật viên,Call the SMT technician now.
+179,SMT_AOI,ESD wrist strap,n.,SMT/AOI,/rɪst stræp/,rít-s sờ-tráp,Vòng đeo tay chống tĩnh điện,Always wear your ESD wrist strap.
+180,SMT_AOI,Scrap,n.,SMT/AOI,/skræp/,sờ-cờ-ráp-p,Phế phẩm / hàng bỏ,Record the scrap quantity today.
+181,Survival_Chunks,Excuse me,phrase,A1,/ɪkˈskjuːz miː/,íc-sờ-kiu-z mi,Xin lỗi (để hỏi / làm phiền),"Excuse me, where is Line 2?"
+182,Survival_Chunks,Could you repeat that?,phrase,A1,/kʊd juː rɪˈpiːt ðæt/,cút diu ri-pít đát,Bạn nhắc lại câu đó được không?,"Sorry, could you repeat that, please?"
+183,Survival_Chunks,Hold on a second,phrase,A1,/həʊld ɒn ə ˈsek.ənd/,hâu-đ on ơ xé-cần-đ,Đợi một chút nhé,"Hold on a second, I'll check."
+184,Survival_Chunks,I'll check it right away,phrase,A2,/aɪl tʃek ɪt raɪt əˈweɪ/,ai-ồ chéc-k ít rai ơ-quây,Tôi sẽ kiểm tra ngay lập tức,"Got it, I'll check it right away."
+185,Survival_Chunks,No worries,phrase,A1,/nəʊ ˈwʌr.iz/,nâu quơ-ri-z,Không sao đâu / Đừng lo,Sorry I'm late! — No worries.
+186,Survival_Chunks,Sounds good!,phrase,A1,/saʊndz ɡʊd/,xao-z gút-đ,Nghe hay đấy / Được đấy!,Let's start at 8. — Sounds good!
+187,Survival_Chunks,I agree with you,phrase,A2,/aɪ əˈɡriː wɪð juː/,ai ơ-gờ-ri quít diu,Tôi đồng ý với bạn,"Yes, I agree with you 100%."
+188,Survival_Chunks,I'm not sure,phrase,A1,/aɪm nɒt ʃɔːr/,am nót sua,Tôi không chắc lắm,"I'm not sure, let me ask."
+189,Survival_Chunks,What does it mean?,phrase,A1,/wɒt dʌz ɪt miːn/,quát đơ-z ít min,Từ/câu này nghĩa là gì?,What does 'tolerance' mean?
+190,Survival_Chunks,How do you say ...?,phrase,A1,/haʊ duː juː seɪ/,hao đu diu xây,Nói ... bằng tiếng Anh thế nào?,How do you say this in English?
+191,Survival_Chunks,Take your time,phrase,A2,/teɪk jɔːr taɪm/,tếch gio tham,"Cứ từ từ, đừng vội","No rush, take your time."
+192,Survival_Chunks,By the way,phrase,A2,/baɪ ðə weɪ/,bai đơ quây,À nhân tiện...,"By the way, did you send the report?"
+193,Survival_Chunks,As soon as possible (ASAP),phrase,A2,/æz suːn æz ˈpɒs.ə.bəl/,e-z xun e-z pó-xơ-bồ,Càng sớm càng tốt,Please fix this as soon as possible.
+194,Survival_Chunks,On my way,phrase,A1,/ɒn maɪ weɪ/,on mai quây,Tôi đang trên đường tới,I'm on my way to Line 1.
+195,Survival_Chunks,Good job!,phrase,A1,/ɡʊd dʒɒb/,gút gióp-b,Làm tốt lắm!,Good job on fixing the feeder!
+196,Survival_Chunks,It doesn't matter,phrase,A2,/ɪt ˈdʌz.ənt ˈmæt.ər/,ít đơ-zần mé-tờ,"Không sao đâu, không quan trọng","It doesn't matter, we can try again."
+197,Survival_Chunks,Let me know,phrase,A2,/let miː nəʊ/,lét mi nâu,Hãy báo cho tôi biết nhé,Let me know when FAI passes.
+198,Survival_Chunks,Thank you for waiting,phrase,A2,/θæŋk juː fɔːr ˈweɪ.tɪŋ/,thanh-k diu pho quết-tinh,Cảm ơn bạn đã chờ,"Thank you for waiting, it's ready now."
+199,Survival_Chunks,Everything is OK,phrase,A1,/ˈev.ri.θɪŋ ɪz əʊˈkeɪ/,ép-vờ-ri-thinh i-z âu-kây,Mọi thứ đều ổn,"Don't worry, everything is OK."
+200,Survival_Chunks,Have a nice weekend!,phrase,A1,/hæv ə naɪs ˈwiːk.end/,hev ơ nai-s quíc-ken-đ,Chúc cuối tuần vui vẻ!,"See you Monday, have a nice weekend!"

@@ -1,0 +1,116 @@
+﻿Group,Word,POS,CEFR,IPA,Vietnamese_Reading_Tip,Vietnamese_Meaning,Example_Sentence
+Verbs_Core,be (am/is/are),v.,A1,/biː/,bi,"thì, là, ở",I am ready for work.
+Verbs_Core,have,v.,A1,/hæv/,hev,có,We have a meeting at 8.
+Verbs_Core,do,v.,A1,/duː/,đu,"làm, thực hiện",I do my check every morning.
+Verbs_Core,go,v.,A1,/ɡəʊ/,gâu,đi,Let's go to Line 1.
+Verbs_Core,come,v.,A1,/kʌm/,căm,"đến, tới",Please come here.
+Verbs_Core,make,v.,A1,/meɪk/,mếch,"làm ra, tạo ra",We make electronic boards.
+Verbs_Core,take,v.,A1,/teɪk/,tếch,"lấy, cầm, mất (thời gian)",It takes five minutes.
+Verbs_Core,get,v.,A1,/ɡet/,ghét,"lấy, nhận, trở nên",Did you get my email?
+Verbs_Core,give,v.,A1,/ɡɪv/,ghív,"đưa, cho","Give me the report, please."
+Verbs_Core,see,v.,A1,/siː/,xi,"nhìn thấy, hiểu",I see the problem now.
+Verbs_Core,know,v.,A1,/nəʊ/,nâu,biết,Do you know his name?
+Verbs_Core,think,v.,A1,/θɪŋk/,thinh-k,"nghĩ, cho rằng",I think the sensor is dirty.
+Verbs_Core,want,v.,A1,/wɒnt/,quón-t,muốn,I want to learn English.
+Verbs_Core,need,v.,A1,/niːd/,nít-đ,cần,We need a new nozzle.
+Verbs_Core,use,v.,A1,/juːz/,diu-z,"sử dụng, dùng",How do I use this tool?
+Verbs_Core,work,v.,A1,/wɜːk/,quớc-k,"làm việc, chạy (máy)",The machine does not work.
+Verbs_Core,check,v.,A1,/tʃek/,chéc-k,kiểm tra,"Check the first board, please."
+Verbs_Core,start,v.,A1,/stɑːt/,sờ-tát-t,"bắt đầu, khởi động",Start the line at 7:30.
+Verbs_Core,stop,v.,A1,/stɒp/,sờ-tóp-p,dừng lại,Stop the machine right now!
+Verbs_Core,wait,v.,A1,/weɪt/,quết-t,"chờ, đợi",Please wait a minute.
+Verbs_Action,say,v.,A1,/seɪ/,xây,nói (nội dung gì),What did the manager say?
+Verbs_Action,tell,v.,A1,/tel/,teo,"nói với, bảo ai đó",Tell me if you need help.
+Verbs_Action,ask,v.,A1,/ɑːsk/,át-s-k,"hỏi, nhờ",Ask the engineer for help.
+Verbs_Action,answer,v.,A1,/ˈɑːn.sər/,an-xờ,trả lời,Please answer my question.
+Verbs_Action,understand,v.,A1,/ˌʌn.dəˈstænd/,ăn-đơ-sờ-ten-đ,hiểu,"Sorry, I don't understand."
+Verbs_Action,explain,v.,A2,/ɪkˈspleɪn/,íc-sờ-pờ-lên,giải thích,Could you explain that again?
+Verbs_Action,speak,v.,A1,/spiːk/,sờ-píc-k,nói (ngôn ngữ / tốc độ),Please speak slowly.
+Verbs_Action,listen,v.,A1,/ˈlɪs.ən/,lít-xần,lắng nghe,Listen carefully to the alarm.
+Verbs_Action,read,v.,A1,/riːd/,rít-đ,đọc,Read the work instruction first.
+Verbs_Action,write,v.,A1,/raɪt/,rai-t,"viết, ghi",Write down the error code.
+Verbs_Action,send,v.,A1,/send/,xen-đ,gửi,I will send the photo soon.
+Verbs_Action,call,v.,A1,/kɔːl/,co-l,"gọi điện, gọi","Call the technician, please."
+Verbs_Action,help,v.,A1,/help/,héo-p,giúp đỡ,Can you help me with this?
+Verbs_Action,try,v.,A1,/traɪ/,trai,"thử, cố gắng",Let's try again.
+Verbs_Action,find,v.,A1,/faɪnd/,phai-n-đ,"tìm, phát hiện",We found the root cause.
+Verbs_Action,show,v.,A1,/ʃəʊ/,sâu,"chỉ cho xem, hiển thị","Show me the defect, please."
+Verbs_Action,change,v.,A1,/tʃeɪndʒ/,trên-ch,"thay đổi, thay thế",We need to change the feeder.
+Verbs_Action,open,v.,A1,/ˈəʊ.pən/,âu-pần,"mở (cửa, nắp, file)",Open the cover slowly.
+Verbs_Action,close,v.,A1,/kləʊz/,cờ-lâu-z,đóng lại,Close the door after use.
+Verbs_Action,repair,v.,A2,/rɪˈpeər/,ri-pe-ơ,sửa chữa,They are repairing the oven.
+Nouns_Core,time,n.,A1,/taɪm/,tham,"thời gian, lần",We don't have much time.
+Nouns_Core,day,n.,A1,/deɪ/,đây,ngày,Have a nice day!
+Nouns_Core,week,n.,A1,/wiːk/,quíc-k,tuần,See you next week.
+Nouns_Core,morning,n.,A1,/ˈmɔː.nɪŋ/,mo-ning,buổi sáng,"Good morning, everyone!"
+Nouns_Core,people,n.,A1,/ˈpiː.pəl/,pi-pồ,"mọi người, người",Many people work here.
+Nouns_Core,name,n.,A1,/neɪm/,nêm,tên,My name is Nam.
+Nouns_Core,home,n.,A1,/həʊm/,hôm,"nhà, về nhà",I go home at 5 PM.
+Nouns_Core,food,n.,A1,/fuːd/,phút-đ,"đồ ăn, thức ăn",The food here is good.
+Nouns_Core,water,n.,A1,/ˈwɔː.tər/,quo-tờ,nước,Can I have some water?
+Nouns_Core,money,n.,A1,/ˈmʌn.i/,măn-ni,tiền,How much money is it?
+Nouns_Core,job,n.,A1,/dʒɒb/,gióp-b,"công việc, nghề",I like my new job.
+Nouns_Core,company,n.,A1,/ˈkʌm.pə.ni/,căm-pơ-ni,công ty,Our company makes electronics.
+Nouns_Core,factory,n.,A2,/ˈfæk.tər.i/,phéc-tơ-ri,"nhà máy, xưởng",I work in an SMT factory.
+Nouns_Core,line,n.,A1,/laɪn/,lai-n,"dây chuyền, hàng",Line 2 is running well.
+Nouns_Core,machine,n.,A1,/məˈʃiːn/,mơ-sin,máy móc,This machine is very fast.
+Nouns_Core,problem,n.,A1,/ˈprɒb.ləm/,pờ-róp-lầm,"vấn đề, sự cố",No problem at all.
+Nouns_Core,error,n.,A2,/ˈer.ər/,e-rờ,lỗi (hệ thống/kỹ thuật),There is an error on screen.
+Nouns_Core,mistake,n.,A1,/mɪˈsteɪk/,mít-sờ-tếch,lỗi sai (do người),"Sorry, that was my mistake."
+Nouns_Core,quality,n.,A2,/ˈkwɒl.ə.ti/,quo-lơ-ti,chất lượng,Quality is our top goal.
+Nouns_Core,report,n.,A1,/rɪˈpɔːt/,ri-pót-t,báo cáo,I sent the daily report.
+Adjectives_Core,good,adj.,A1,/ɡʊd/,gút-đ,"tốt, ổn",The solder joint looks good.
+Adjectives_Core,bad,adj.,A1,/bæd/,bét-đ,"xấu, kém, hỏng",That is a bad component.
+Adjectives_Core,big,adj.,A1,/bɪɡ/,bíc-g,"to, lớn",It is a big factory.
+Adjectives_Core,small,adj.,A1,/smɔːl/,sờ-mo-l,"nhỏ, bé",This resistor is very small.
+Adjectives_Core,new,adj.,A1,/njuː/,niu,mới,We have a new model today.
+Adjectives_Core,old,adj.,A1,/əʊld/,âu-đ,"cũ, già",Change the old nozzle.
+Adjectives_Core,right,adj.,A1,/raɪt/,rai-t,"đúng, bên phải","Yes, that is right."
+Adjectives_Core,wrong,adj.,A1,/rɒŋ/,rong,"sai, nhầm",Something is wrong here.
+Adjectives_Core,easy,adj.,A1,/ˈiː.zi/,i-zi,dễ dàng,This step is easy.
+Adjectives_Core,hard,adj.,A1,/hɑːd/,hát-đ,"khó, cứng",English is not too hard.
+Adjectives_Core,fast,adj.,A1,/fɑːst/,phát-s-t,nhanh,You speak too fast.
+Adjectives_Core,slow,adj.,A1,/sləʊ/,sờ-lâu,chậm,The conveyor is too slow.
+Adjectives_Core,ready,adj.,A1,/ˈred.i/,ré-đi,sẵn sàng,Line 1 is ready to run.
+Adjectives_Core,busy,adj.,A1,/ˈbɪz.i/,bi-zi,bận rộn,I am busy right now.
+Adjectives_Core,clean,adj.,A1,/kliːn/,cờ-lin,sạch sẽ,Keep the stencil clean.
+Adjectives_Core,dirty,adj.,A1,/ˈdɜː.ti/,đớ-ti,bẩn,The camera lens is dirty.
+Adjectives_Core,broken,adj.,A2,/ˈbrəʊ.kən/,bờ-râu-cần,"bị hỏng, gãy, vỡ",The sensor cable is broken.
+Adjectives_Core,normal,adj.,A2,/ˈnɔː.məl/,no-mồ,bình thường,Everything is back to normal.
+Adjectives_Core,same,adj.,A1,/seɪm/,xêm,giống nhau,It is the same problem.
+Adjectives_Core,different,adj.,A1,/ˈdɪf.ər.ənt/,đíp-phơ-rần-t,khác nhau,This part is different.
+Function_Time_Place,email,n.,A1,/ˈiː.meɪl/,i-meo,thư điện tử (email),Please check your email.
+Function_Time_Place,please,excl.,A1,/pliːz/,pờ-li-z,"làm ơn, vui lòng","Wait here, please."
+Function_Time_Place,sorry,adj.,A1,/ˈsɒr.i/,só-ri,xin lỗi,"Sorry, I am late."
+Function_Time_Place,thank,v.,A1,/θæŋk/,thanh-k,cảm ơn,Thank you very much!
+Function_Time_Place,what,pron.,A1,/wɒt/,quát-t,"cái gì, gì",What is the error?
+Function_Time_Place,where,adv.,A1,/weər/,que-ơ,ở đâu,Where is the spare part?
+Function_Time_Place,when,adv.,A1,/wen/,quen,khi nào,When do we start?
+Function_Time_Place,why,adv.,A1,/waɪ/,quai,tại sao,Why did the line stop?
+Function_Time_Place,how,adv.,A1,/haʊ/,hao,"như thế nào, bao nhiêu",How do you fix it?
+Function_Time_Place,who,pron.,A1,/huː/,hu,ai,Who is on duty today?
+Function_Time_Place,now,adv.,A1,/naʊ/,nao,bây giờ,Check it right now.
+Function_Time_Place,today,adv.,A1,/təˈdeɪ/,tơ-đây,hôm nay,Today we run model A.
+Function_Time_Place,tomorrow,adv.,A1,/təˈmɒr.əʊ/,tơ-mó-râu,ngày mai,See you tomorrow morning.
+Function_Time_Place,yesterday,adv.,A1,/ˈjes.tə.deɪ/,dét-s-tơ-đây,hôm qua,We fixed it yesterday.
+Function_Time_Place,here,adv.,A1,/hɪər/,hia,ở đây,Put the board here.
+Function_Time_Place,there,adv.,A1,/ðeər/,đe-ơ,"ở kia, ở đó",The tools are over there.
+Function_Time_Place,always,adv.,A1,/ˈɔːl.weɪz/,o-quây-z,luôn luôn,Always wear ESD shoes.
+Function_Time_Place,never,adv.,A1,/ˈnev.ər/,né-vờ,không bao giờ,Never touch hot parts.
+Function_Time_Place,before,prep.,A1,/bɪˈfɔːr/,bi-pho,trước khi,Check FAI before running.
+Function_Time_Place,after,prep.,A1,/ˈɑːf.tər/,áp-tờ,sau khi,Clean the desk after work.
+SMT_AOI,Production line,n.,SMT/AOI,/prəˈdʌk.ʃən laɪn/,pờ-rơ-đắc-sần lai,Dây chuyền sản xuất,Line 1 is running normally today.
+SMT_AOI,SMT Mounter,n.,SMT/AOI,/ˈmaʊn.tər/,mao-tờ,Máy dán linh kiện SMT,The SMT mounter has a feeder error.
+SMT_AOI,Reflow oven,n.,SMT/AOI,/ˈriː.fləʊ ˈʌv.ən/,ri-phờ-lâu á-vần,Lò hàn hồi lưu,Check the reflow oven temperature.
+SMT_AOI,Solder paste printer (SPI),n.,SMT/AOI,/ˈsɒl.dər peɪst ˈprɪn.tər/,só-đờ pết pờ-rin-tờ,Máy in kem thiếc / Kiểm tra SPI,The stencil is blocked.
+SMT_AOI,Nozzle,n.,SMT/AOI,/ˈnɒz.əl/,nó-zồ,Đầu hút linh kiện,We need to clean nozzle number 3.
+SMT_AOI,Cold solder,n.,SMT/AOI,/kəʊld ˈsɒl.dər/,câu só-đờ,Lỗi hàn ảo / hàn không ngấu,AOI found a cold solder joint on pin 2.
+SMT_AOI,Solder bridge,n.,SMT/AOI,/ˈsɒl.dər brɪdʒ/,só-đờ bơ-rít-ch,Lỗi dính thiếc / cầu thiếc,Solder bridging caused a short circuit.
+SMT_AOI,Misalignment,n.,SMT/AOI,/ˌmɪs.əˈlaɪn.mənt/,mít-sờ-lai-mần,Lỗi lệch vị trí linh kiện,Resistor R105 has a misalignment issue.
+SMT_AOI,Missing component,n.,SMT/AOI,/ˈmɪs.ɪŋ kəmˈpəʊ.nənt/,mít-xing cầm-pâu-nần,Thiếu linh kiện,Missing component at C102. Stop the line.
+SMT_AOI,Tombstone,n.,SMT/AOI,/ˈtuːm.stəʊn/,tum-sờ-tôn,Lỗi dựng bia linh kiện,High heat caused a tombstone defect.
+SMT_AOI,First Article Inspection (FAI),n.,SMT/AOI,/fɜːst ˈɑː.tɪ.kəl ɪnˈspek.ʃən/,phớt a-ti-cồ in-sờ-péc-sần,Kiểm tra sản phẩm đầu chuyền,We must pass FAI before mass production.
+SMT_AOI,Defect analysis,n.,SMT/AOI,/ˈdiː.fekt əˈnæl.ə.sɪs/,đi-phéc ơ-ne-lơ-xít,Phân tích lỗi sản phẩm,The QC engineer is doing defect analysis.
+SMT_AOI,Changeover,n.,SMT/AOI,/ˈtʃeɪndʒˌəʊ.vər/,trên-châu-vờ,Chuyển đổi mã hàng (đổi model),Line changeover takes 30 minutes.
+SMT_AOI,Downtime,n.,SMT/AOI,/ˈdaʊn.taɪm/,đao-tham,Thời gian dừng máy,We want to reduce machine downtime.
+SMT_AOI,Root cause,n.,SMT/AOI,/ruːt kɔːz/,rút co-z,Nguyên nhân gốc rễ,What is the root cause of this alarm?
